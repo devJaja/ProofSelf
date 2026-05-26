@@ -1,0 +1,19 @@
+{
+  "name": "proofself-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ProofSelf AI Agent — autonomous on-chain oracle with Self Agent ID (ERC-8004)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "register": "npx @selfxyz/agent-sdk register --mode wallet-free --key $AGENT_PRIVATE_KEY --rpc https://forno.celo.org"
+  },
+  "dependencies": {
+    "@selfxyz/agent-sdk": "^0.2.1",
+    "dotenv": "^16.4.0",
+    "ethers": "^6.13.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
